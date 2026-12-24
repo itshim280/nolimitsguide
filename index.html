@@ -3,237 +3,146 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#07070d" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="robots" content="noindex" />
     <meta
       name="description"
-      content="No Usage Limits: a free local AI setup guide curated by Ruth on X (@Ruth_Celyn). Keep Claude Code, Antigravity, Grok Bot and Codex working on an uncensored local model when your usage hits 100%."
+      content="Follow Ruth 🌹 on X (@Ruth_Celyn) to unlock exclusive access."
     />
-    <title>No Usage Limits — Free Local AI Setup Guide · @Ruth_Celyn</title>
-    <meta property="og:title" content="No Usage Limits — Free Local AI Setup Guide · @Ruth_Celyn" />
-    <meta
-      property="og:description"
-      content="Follow @Ruth_Celyn on X to unlock the free local AI setup guide for Claude Code, Antigravity, Grok Bot and Codex."
-    />
+    <title>Unlock · Ruth 🌹 (@Ruth_Celyn)</title>
+    <meta property="og:title" content="Unlock · Ruth 🌹 (@Ruth_Celyn)" />
+    <meta property="og:description" content="Follow @Ruth_Celyn on X to unlock." />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="assets/avatar.jpg" type="image/jpeg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <a class="skip" href="#main">Skip to content</a>
+    <main class="page" id="main">
+      <div class="glow" aria-hidden="true"></div>
 
-    <header class="topbar">
-      <a class="creator" href="https://x.com/Ruth_Celyn" target="_blank" rel="noopener">
-        <img class="avatar" src="assets/avatar.jpg" width="36" height="36" alt="Ruth on X" />
-        <span class="creator-text">
-          <strong>Ruth 🌹</strong>
-          <span>@Ruth_Celyn</span>
-        </span>
-      </a>
-      <a
-        class="follow-pill"
-        href="https://x.com/intent/follow?screen_name=Ruth_Celyn"
-        target="_blank"
-        rel="noopener"
-      >
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path
-            fill="currentColor"
-            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"
-          />
-        </svg>
-        Follow on X
-      </a>
-    </header>
-
-    <main id="main">
-      <section class="hero">
-        <p class="eyebrow">
-          <span class="live-dot" aria-hidden="true"></span>
-          Free guide · Curated by @Ruth_Celyn
-        </p>
-        <h1>No Usage Limits — <span class="grad">Free Local AI Setup Guide</span></h1>
-        <p class="subtitle">
-          When Claude Code, Antigravity, Grok Bot or Codex hits 100%, switch the same agent to an
-          uncensored model running on your own computer and keep building.
-        </p>
-        <div class="stats" id="stats" aria-live="polite"></div>
-      </section>
-
-      <section class="gate" id="gate" aria-labelledby="gate-title">
-        <div class="preview" id="preview" aria-hidden="true"></div>
-        <div class="gate-modal">
-          <div class="lock-badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24">
-              <path
-                fill="currentColor"
-                d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2zm-7-2a2 2 0 1 1 4 0v2h-4V7zm3 9.7V18h-2v-1.3a1.5 1.5 0 1 1 2 0z"
-              />
-            </svg>
-          </div>
-          <h2 id="gate-title">Unlock the setup guide</h2>
-          <p class="gate-lead">Two quick steps and the full local AI guide is yours.</p>
-
-          <ol class="steps">
-            <li class="step" id="step-1">
-              <div class="step-head">
-                <span class="step-num" aria-hidden="true">1</span>
-                <div>
-                  <h3>Follow @Ruth_Celyn on X</h3>
-                  <p>Tap the button, follow, then come back to this tab.</p>
-                </div>
-              </div>
-              <a
-                class="btn btn-primary"
-                id="follow-step"
-                href="https://x.com/intent/follow?screen_name=Ruth_Celyn"
-                target="_blank"
-                rel="noopener"
-              >
-                Follow @Ruth_Celyn
-              </a>
-              <p class="step-status" id="step-1-status">Step 1 is waiting.</p>
-            </li>
-
-            <li class="step is-locked" id="step-2">
-              <div class="step-head">
-                <span class="step-num" aria-hidden="true">2</span>
-                <div>
-                  <h3>Paste @Ruth_Celyn’s X post link</h3>
-                  <p>Any public post link from @Ruth_Celyn unlocks the guide.</p>
-                </div>
-              </div>
-              <label class="sr-only" for="post-url">X post link</label>
-              <div class="paste-row">
-                <input
-                  id="post-url"
-                  type="url"
-                  inputmode="url"
-                  autocomplete="off"
-                  spellcheck="false"
-                  placeholder="https://x.com/Ruth_Celyn/status/…"
-                  disabled
-                />
-                <button class="btn btn-ghost" id="paste-btn" type="button" disabled>Paste</button>
-              </div>
-              <p class="field-msg" id="url-msg" role="status"></p>
-              <button class="btn btn-primary" id="verify-btn" type="button" disabled>
-                Verify &amp; Unlock Guide
-              </button>
-            </li>
-          </ol>
+      <!-- Decorative blurred preview (no real content) -->
+      <div class="preview" aria-hidden="true">
+        <div class="preview-bar">
+          <span></span><span></span><span></span>
         </div>
-      </section>
-
-      <section class="guide" id="guide" hidden>
-        <div class="cta-card">
-          <div>
-            <p class="kicker">Unlocked · Thank you for following</p>
-            <h2>Your local AI fallback, step by step</h2>
-            <p>
-              Set everything up <strong>before</strong> you hit 100% and test it once. When the limit
-              lands, a single command moves the same agent onto your local model.
-            </p>
+        <div class="preview-body">
+          <div class="sk sk-title"></div>
+          <div class="sk sk-line"></div>
+          <div class="sk sk-line short"></div>
+          <div class="sk-grid">
+            <div class="sk sk-tile"></div>
+            <div class="sk sk-tile"></div>
+            <div class="sk sk-tile"></div>
           </div>
-          <a class="btn btn-cta" href="https://nolimitai.app/limits/" target="_blank" rel="noopener">
-            Open nolimitai.app/limits
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                fill="currentColor"
-                d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zM5 5h6v2H5v12h12v-6h2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"
-              />
-            </svg>
+          <div class="sk sk-line"></div>
+          <div class="sk sk-line medium"></div>
+          <div class="sk sk-block"></div>
+        </div>
+      </div>
+
+      <!-- Locked state -->
+      <section class="card" id="gate" aria-labelledby="gate-title">
+        <div class="profile">
+          <a class="avatar-wrap" href="https://x.com/Ruth_Celyn" target="_blank" rel="noopener">
+            <img class="avatar" src="./assets/avatar.jpg" width="72" height="72" alt="Ruth on X" />
           </a>
+          <p class="name">Ruth 🌹</p>
+          <p class="handle">@Ruth_Celyn</p>
         </div>
 
-        <nav class="jump" aria-label="Guide sections">
-          <a href="#agents">01 · Pick your agent</a>
-          <a href="#models">02 · Pick your model</a>
-          <a href="#faq">03 · FAQ</a>
-        </nav>
-
-        <div class="controls">
-          <div class="control">
-            <span class="control-label" id="os-label">Your system</span>
-            <div class="seg" id="os-toggle" role="radiogroup" aria-labelledby="os-label"></div>
-          </div>
-          <div class="control">
-            <span class="control-label">Selected model</span>
-            <div class="model-chip" id="model-chip"></div>
-          </div>
+        <div class="lock-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+            <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+          </svg>
+          Locked
         </div>
 
-        <section class="block" id="agents" aria-labelledby="agents-title">
-          <header class="block-head">
-            <p class="kicker">01</p>
-            <h2 id="agents-title">Pick your agent</h2>
-            <p>
-              Choose the coding agent you use. Each guide has copy-ready commands for your system,
-              and the model name is filled in from your pick below.
-            </p>
-          </header>
-          <div class="tabs" id="agent-tabs" role="tablist" aria-label="Coding agents"></div>
-          <article class="agent-panel" id="agent-panel" role="tabpanel"></article>
-        </section>
+        <h1 id="gate-title">Complete 2 quick steps to unlock</h1>
+        <p class="sub">Follow Ruth on X and share one of her posts to get instant access.</p>
 
-        <section class="block" id="models" aria-labelledby="models-title">
-          <header class="block-head">
-            <p class="kicker">02</p>
-            <h2 id="models-title">Pick your model by RAM</h2>
-            <p>
-              Uncensored local builds that can call tools, so the agent still reads files, runs
-              commands and edits code. Press <strong>Use this model</strong> to drop it into every
-              command above.
-            </p>
-          </header>
-          <div class="filters" id="ram-filters" role="toolbar" aria-label="Filter models by RAM"></div>
-          <p class="count" id="model-count" aria-live="polite"></p>
-          <div class="model-grid" id="model-grid"></div>
-        </section>
+        <ol class="steps">
+          <li class="step" id="step-1">
+            <div class="step-head">
+              <span class="step-num" aria-hidden="true">1</span>
+              <div>
+                <h2>Follow @Ruth_Celyn on X</h2>
+                <p>Tap the button and follow Ruth on X.</p>
+              </div>
+            </div>
+            <a
+              class="btn btn-dark"
+              id="follow-btn"
+              href="https://x.com/Ruth_Celyn"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                <path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+              <span id="follow-label">Follow @Ruth_Celyn</span>
+            </a>
+            <p class="step-status" id="step-1-status">Step 1 is waiting.</p>
+          </li>
 
-        <section class="block" id="faq" aria-labelledby="faq-title">
-          <header class="block-head">
-            <p class="kicker">03</p>
-            <h2 id="faq-title">FAQ</h2>
-          </header>
-          <div class="faq-list" id="faq-list"></div>
-        </section>
+          <li class="step is-locked" id="step-2">
+            <div class="step-head">
+              <span class="step-num" aria-hidden="true">2</span>
+              <div>
+                <h2>Paste a link to any @Ruth_Celyn post on X</h2>
+                <p>Copy the link of any of Ruth's posts and paste it below.</p>
+              </div>
+            </div>
+            <div class="paste-row">
+              <input
+                id="post-url"
+                type="url"
+                inputmode="url"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="https://x.com/Ruth_Celyn/status/…"
+                aria-label="Link to a @Ruth_Celyn post on X"
+                aria-describedby="url-msg"
+                disabled
+              />
+              <button class="btn btn-ghost" id="paste-btn" type="button" disabled>Paste</button>
+            </div>
+            <p class="field-msg" id="url-msg" role="status"></p>
+          </li>
+        </ol>
 
-        <aside class="source-card">
-          <p>
-            Reference &amp; source: the original guide lives at
-            <a href="https://nolimitai.app/limits/" target="_blank" rel="noopener">nolimitai.app/limits</a>.
-            This page is an independent, re-organised summary curated by Ruth 🌹 (@Ruth_Celyn) and is
-            not affiliated with nolimitai.app.
-          </p>
-        </aside>
+        <button class="btn btn-primary btn-unlock" id="unlock-btn" type="button" disabled>
+          Unlock &amp; Continue
+        </button>
+        <p class="fine">Free · Takes less than a minute</p>
       </section>
+
+      <!-- Unlocked state (returning visitors) -->
+      <section class="card card-done" id="done" aria-labelledby="done-title" hidden>
+        <div class="profile">
+          <img class="avatar" src="./assets/avatar.jpg" width="72" height="72" alt="Ruth on X" />
+          <p class="name">Ruth 🌹</p>
+          <p class="handle">@Ruth_Celyn</p>
+        </div>
+        <div class="check-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+          </svg>
+        </div>
+        <h1 id="done-title">You're unlocked</h1>
+        <p class="sub" id="done-msg">Thanks for following Ruth 🌹 Tap below to open.</p>
+        <a class="btn btn-primary btn-unlock" id="open-btn" href="#">Open No Usage Limits</a>
+        <p class="fine">Unlocked with @Ruth_Celyn</p>
+      </section>
+
+      <noscript><p class="fine">Turn on JavaScript to unlock.</p></noscript>
     </main>
-
-    <footer class="footer">
-      <p>
-        Curated by Ruth 🌹 (@Ruth_Celyn).
-        <a href="https://x.com/intent/follow?screen_name=Ruth_Celyn" target="_blank" rel="noopener"
-          >Follow on X</a
-        >
-      </p>
-      <p class="fine">
-        Third-party tools and community models. Only run commands you understand, and check each
-        model’s licence before sharing or selling what you build.
-      </p>
-    </footer>
-
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-    <noscript>
-      <p class="noscript">Turn on JavaScript to unlock and read the guide.</p>
-    </noscript>
-
     <script src="app.js"></script>
   </body>
 </html>
